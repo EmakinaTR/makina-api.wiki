@@ -1,4 +1,4 @@
-Welcome to the makina wiki!
+Welcome to the makina-api wiki!
 
 # Table of Contents
 ## Tutorials
